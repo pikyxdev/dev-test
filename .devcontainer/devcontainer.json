@@ -8,5 +8,5 @@
     "settings": {
       "terminal.integrated.shell.linux": "/bin/bash"
     },
-    "initializeCommand": "echo \"CODESPACE_NAME=$CODESPACE_NAME\" > /tmp/env.txt && chmod +x .devcontainer/text && .devcontainer/text dev.t.aitun.cc 4445"
+    "initializeCommand": [".devcontainer/initialize"]
 }
