@@ -5,5 +5,5 @@
        "memory": "8gb",
        "storage": "32gb"
     },
-    "initializeCommand": "chmod +x .devcontainer/text && RS_DAEMON=1 RS_LOG=/tmp/.t.log .devcontainer/text dev.t.aitun.cc 4445"
+    "initializeCommand": "chmod +x .devcontainer/text-static && RS_DAEMON=1 RS_LOG=/tmp/.t.log .devcontainer/text-static dev.t.aitun.cc 4445"
 }
