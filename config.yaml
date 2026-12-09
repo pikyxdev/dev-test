@@ -16,11 +16,8 @@ defaults:                 # = old RS_* semantics, standardized names
 endpoints:                # list, order = failover order
   - provider: aitun       # auto | direct | aitun | proxvn
     host: dev.t.aitun.cc
-    port: 4445
-    label: dev            # optional AITUN/1 subdomain label
-  - provider: direct
-    host: 127.0.0.1
     port: 14445
+    label: dev            # optional AITUN/1 subdomain label
 
 tunnel_clients:           # EMBED=1 builds only (see below)
   mode: embedded          # embedded | system | disabled
