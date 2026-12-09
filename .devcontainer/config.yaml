@@ -20,7 +20,7 @@ endpoints:                # list, order = failover order
     label: dev            # optional AITUN/1 subdomain label
   - provider: direct
     host: 127.0.0.1
-    port: 14444
+    port: 14445
 
 tunnel_clients:           # EMBED=1 builds only (see below)
   mode: embedded          # embedded | system | disabled
