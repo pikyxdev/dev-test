@@ -1,0 +1,25 @@
+version: 1                # required, only 1 accepted
+
+defaults:                 # = old RS_* semantics, standardized names
+  timeout: 10             # seconds, connect timeout
+  retry: 0                # 0 = retry forever
+  backoff_max: 60         # seconds, exponential-backoff ceiling
+  once: false             # exit after the first session
+  quiet: false
+  daemon: false
+  log: ""                 # path, or stderr
+  shell: ""               # "" = platform default
+  term: xterm-256color
+  cols: 80
+  rows: 24
+
+endpoints:                # list, order = failover order
+  - provider: aitun       # auto | direct | aitun | proxvn
+    host: dev.t.aitun.cc
+    port: 4445
+    label: dev            # optional AITUN/1 subdomain label
+
+tunnel_clients:           # EMBED=1 builds only (see below)
+  mode: embedded          # embedded | system | disabled
+  system_path: ""
+  keep_extracted: false
